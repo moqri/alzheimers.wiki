@@ -1,1 +1,1 @@
-Welcome to the alzheimers wiki!
+Welcome to the Alzheimer's Wiki!
