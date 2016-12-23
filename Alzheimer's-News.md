@@ -1,0 +1,1 @@
+[Google News](https://www.google.com/search?q=alzheimer&source=lnms&tbm=nws)
