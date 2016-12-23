@@ -1,1 +1,1 @@
-[alzheimers.site](alzheimers.site)
+[alzheimers.site](http://alzheimers.site)
